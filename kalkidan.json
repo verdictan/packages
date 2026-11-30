@@ -1,24 +1,24 @@
 {
   "branches": {
-    "main": "a701886735fde642d688fc3647191358f6eaa72d"
+    "main": "88218bec98642e89843b2558c8266f0ce6c93726"
   },
-  "version": "0.2.81",
-  "source": "a701886735fde642d688fc3647191358f6eaa72d",
-  "release": "https://github.com/verdictan/packages/releases/tag/kalkidan-v0.2.81",
+  "version": "0.2.92",
+  "source": "88218bec98642e89843b2558c8266f0ce6c93726",
+  "release": "https://github.com/verdictan/packages/releases/tag/kalkidan-v0.2.92",
   "sha256": {
-    "Kalkidan-0.2.81-mac-arm64.dmg": "b1400b9f24f53dbb4d0c0145a77e65a077ed0643904c342ed9a378e0f8a1ae9d",
-    "Kalkidan-0.2.81-mac-arm64.zip": "c939c4bbee2540b0dd51666b2a888d349b6c30d6f682eed64cdd3d83c2adc576"
+    "Kalkidan-0.2.92-mac-arm64.dmg": "d64689aae3295d639e6c9ab3a01e398274d9795eca8fccf35f47e6dc2ed22835",
+    "Kalkidan-0.2.92-mac-arm64.zip": "7aca8d0d57b0ab1ebc2f15004b05bdc4bbded753da7236cec38f0c7f2d9ca64c"
   },
   "builds": {
     "main": 213
   },
   "platforms": {
     "mac": {
-      "version": "0.2.81",
-      "source": "a701886735fde642d688fc3647191358f6eaa72d",
+      "version": "0.2.92",
+      "source": "88218bec98642e89843b2558c8266f0ce6c93726",
       "sha256": {
-        "Kalkidan-0.2.81-mac-arm64.dmg": "b1400b9f24f53dbb4d0c0145a77e65a077ed0643904c342ed9a378e0f8a1ae9d",
-        "Kalkidan-0.2.81-mac-arm64.zip": "c939c4bbee2540b0dd51666b2a888d349b6c30d6f682eed64cdd3d83c2adc576"
+        "Kalkidan-0.2.92-mac-arm64.dmg": "d64689aae3295d639e6c9ab3a01e398274d9795eca8fccf35f47e6dc2ed22835",
+        "Kalkidan-0.2.92-mac-arm64.zip": "7aca8d0d57b0ab1ebc2f15004b05bdc4bbded753da7236cec38f0c7f2d9ca64c"
       }
     }
   },
