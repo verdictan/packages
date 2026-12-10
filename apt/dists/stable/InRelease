@@ -5,38 +5,38 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 28 Nov 2026 23:17:10 +0000
+Date: Thu, 10 Dec 2026 17:46:42 +0000
 Description: Verdictan stable package repository
 Label: Verdictan
 Origin: Verdictan
 Suite: stable
 MD5Sum:
- dd2697bc6ee08924b5235fe2ceba1cf6             1522 Release
- 6cc64c685e7de8cf69ef3e1bf785e56d            41155 main/binary-amd64/Packages
- 787987ed69d5ba65038500efe7b981fd            12414 main/binary-amd64/Packages.gz
+ 69912de13f44568a1bf32415152fc11d             1522 Release
+ 1112a9855e8fac74160094fe61c10c34            41756 main/binary-amd64/Packages
+ 7484ea187aa4ba6f0edd566039b0d555            12593 main/binary-amd64/Packages.gz
 SHA1:
- 93e8a2e1c4d3192a7ff57ad5c51212660c0ebe54             1522 Release
- 3f874c33c5c8160fa74c8cf17ffc4ac453a178c4            41155 main/binary-amd64/Packages
- d0d4798dec44c328379b8d7bf30f167368ed7262            12414 main/binary-amd64/Packages.gz
+ b0ffa51d9942129af40d329755d629535117609e             1522 Release
+ bfade8460159b8fb57058e4f2779689cd5f2c2b2            41756 main/binary-amd64/Packages
+ b8815222a214f0f74c62939eb5998d55cb9b086d            12593 main/binary-amd64/Packages.gz
 SHA256:
- 41d1acd3ce52475263057bbf16bdae9c9af12ad93adaa2606bc0a05aee914b82             1522 Release
- 1559af525529df3be913584ac5873d378df32d03551cc084dce136adcf59aa1f            41155 main/binary-amd64/Packages
- 07f09e25d086bce5fca78c78eca91700feb9e0d8147439d972060efa80b895f5            12414 main/binary-amd64/Packages.gz
+ 24f03f8b8b99759d1d6cfc98c720bc4121c0a09e290563755ffaedb91fdffe61             1522 Release
+ 7262163b2e16c142ce42474ebd325dfb5ceb8deea85fc068be02cb67c210b388            41756 main/binary-amd64/Packages
+ ff245633e573264de03ff96420614abcf02a2152f45ed7b7e82b78971ec53b5d            12593 main/binary-amd64/Packages.gz
 SHA512:
- 2d5e2e07b85dd07c7e30aa524fba970c0e797415e4b25fde5bef2c1729caf08c5caf6985a03e946c69d14d90e7a48ad666cdf727027a5716c93bc588fe05327b             1522 Release
- 984958d15a0b1b03fc9279ad53cc4c0a0de3b28743f7d5e296fccc5d2da5e42d49d7ea72aec0c6ae6aa2bc2a710fc277c7896df8db6de493ed43a7af17271334            41155 main/binary-amd64/Packages
- c01478c17425d30175dff40e2bdac4743f8106050f8140efb3794baa062816dc872b38307d5a0d9e09a268a622f754506418670ae424cf05e86e46828d96a15b            12414 main/binary-amd64/Packages.gz
+ fdf3dff82db5acf57cebaa153279c680540078444cf68bbc2d08ad90b87f2c6487919c922d305f7d52b3e923b8b3e35a06b6e1faf6170b45fe21514ac107ea24             1522 Release
+ d7d3674f4ec760f2b4e537986561a914cfe27ac18a170c660811dddcac09a4fddbdfd11d8fe3a8ffa92e3ef10b19a6b78c12dbd59fc5c150b72f748d744afdd7            41756 main/binary-amd64/Packages
+ 5bc49b05f478c81cb4d585f0545faca40b9704b629f03e6c1a495f4a393670c8289d33c575018d82487b2dcb613e5b07dd7e64b3f325af721a6e624d8750cd65            12593 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEExpRBkBXYTNvDNv1MDr6vCEIS1moFAmsLYQIACgkQDr6vCEIS
-1mqPngv+I/n4CQ8uC6RScuOi/4UCcHZ6r8NQR4ILv/Ra7+xuVhJ03YKAXkFVgl5t
-JXpCoUsJ9ifTS6egK5bX5dqNM4IGUnUpmJAy6YnN7agDhlQI84XQV7gqN+U3n0hu
-+mYtK7b4/RdYlVIP3rX4Uu5TJ3DYQmwaL45NsUCDF1TzSwfwYNsrtZ2la7HZtvr4
-kuIG0ICShPFrTsmk//i7jCS71b3Hw3ruPnfuNMgWND47cpayAFxsldZXOIuJchdo
-ZVeZoZOwbe8df1DdaBFN4VypzIORoxWTy0wRn2YNIGXxv1WEcrfgqnU6W1xErSM+
-cA2D6/Kcv1rEs1KYbErYCJL0f+gsLOLavFXrfNuSVwnRuEhGXfZj3kabZmc3RPx8
-JcaE9KrDF5Mprw/S6i/IWgM2+eE/f6qWwLPXfe+W5ZBbXog82IlDtJwQH0nitaFf
-qeGpZAbSuKLL7QrOCBzvY+oWDp3izwyEiHcdW1ixosQM6E8Ybt8BW5hBfRTPofCF
-Pr885ebc
-=YRQi
+iQGzBAEBCAAdFiEExpRBkBXYTNvDNv1MDr6vCEIS1moFAmsa5YwACgkQDr6vCEIS
+1mplqQv/dHzy7yXNmvmrR2V3Jr9CmkHtin7seqEHHpBOfI3H7kGYOasK4pSI34k0
+4eqU6Zw3j+gQubO9Btj4A0NveBjeI+nSo+ZZzQc9K/G6ROmjNDUDLzl86ISAL2yc
+EVL4DlS+Er62xOZYso3rM8xcqEBj5vo3I+JrPGGPPNp6eJa9ansJS5rFJYuhiqxQ
+RJAeR4n4Lm40V4DVA77AG7g8KO4OgqrWQ8vNYD8efgY6vmAdYghiN5UWV1Zw7rE7
++VXVzS9RLeG7NXXC7aIZrRE7WxomhBgUYhARQZ5myOxJ718ONW25nbjEWz4mo/uM
+Ey78jGgKb1rUdOKld0smRs90JZrC8jMnqAzXRTTPfWM02W37Y1p8s6UD8INr0u0T
+tkQvwUR4UeBfTAAW+YBM5WbbBVt+GEnrSftzxK36XUFIvWJMhqHTS5jjDZ8+gXMF
+UKkAxAJ3sdo/Jh3hfcfUyD6xL6fl4IJ5gO43nL5HN2KYPfbZRDW2RJY7xSYWcxZm
+gdwLojLv
+=OB/f
 -----END PGP SIGNATURE-----
