@@ -1297,6 +1297,21 @@ Description: Verdictan AI governance gateway CLI
 
 Package: verdictan
 Architecture: amd64
+Version: 0.6.76-1
+Priority: optional
+Maintainer: Verdictan <support@verdictan.com>
+Installed-Size: 174462
+Filename: pool/main/v/verdictan/verdictan_0.6.76-1_amd64.deb
+Size: 54873244
+MD5sum: ec9933ffafe7d509108b22aecadaa2e4
+SHA1: 40b89fe7515819de5a69ee62ce6eac298ed8296b
+SHA256: bf45caa220c2a06188441be6aab8fc66b57d14a78869724f2959a7168a8423f1
+SHA512: 0d0fad0a208f37e966e37096ceed5f81394fc34b623228b54ec71012ee789d819f4a8f5c821f828d8c95105d7d9ea31d8fe0b8830663df1a099ab3f836a52427
+Homepage: https://verdictan.com
+Description: Verdictan AI governance gateway CLI
+
+Package: verdictan
+Architecture: amd64
 Version: 0.6.8-1
 Priority: optional
 Maintainer: Verdictan <support@verdictan.com>
