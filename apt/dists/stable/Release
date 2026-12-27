@@ -2,24 +2,24 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 26 Dec 2026 13:07:51 +0000
+Date: Sun, 27 Dec 2026 17:53:59 +0000
 Description: Verdictan stable package repository
 Label: Verdictan
 Origin: Verdictan
 Suite: stable
 MD5Sum:
- 525db4433520b8577dc99220c93cfe8e             1522 Release
- 21158e9916c22562f25628d523025279            55579 main/binary-amd64/Packages
- 56490c19f408284ab838dbcf23e58149            16796 main/binary-amd64/Packages.gz
+ 581697981e00632b5f81bfd51ce4cca6             1522 Release
+ af4e742514d3c81cf28ed47a1aee1668            56180 main/binary-amd64/Packages
+ c031352544b4dfecd031c7e6689aa2cc            16976 main/binary-amd64/Packages.gz
 SHA1:
- bf7ddc1e4c8c75b465fa1211aca6b3f052df6c47             1522 Release
- d6b84c26799b42a42adead27da1bf03c785f07ab            55579 main/binary-amd64/Packages
- 332f8d4ddd1da419effd01f118c346665a422f2c            16796 main/binary-amd64/Packages.gz
+ 10e80c9d2e3bdcfcdab4625a6b57f58570d9969f             1522 Release
+ 33d3b8731a7ff2a7782cdad0b61664e336f0b048            56180 main/binary-amd64/Packages
+ 093adc568e3573fc3a934b3f738a9641177d183f            16976 main/binary-amd64/Packages.gz
 SHA256:
- 71e5adeb1d44f366277d7cdcec7ef8d8757426bfb8882f5bda2998a3b6e1f669             1522 Release
- 9acd6d37d8b5b1c0ccca77bedbf206e2f7c1f79374d4de4eea07e6a3a2afff22            55579 main/binary-amd64/Packages
- f8f3143d6631deece9eb8f15f56298e23cd28ad354cdc0456378bc05b9357be4            16796 main/binary-amd64/Packages.gz
+ 442f962c24cca4fb1d4b8f19c4ec29bb70fccbe9449561b2e20831153c9bf087             1522 Release
+ e86609e4481ab9838c332e6d2fd0fbbc41d0811f1afba87500de3dc6653f8953            56180 main/binary-amd64/Packages
+ 6106b3f6cc40e13c55af970b6aa44c0d789626d06da5d301f559f03a143758e1            16976 main/binary-amd64/Packages.gz
 SHA512:
- 2c8f974d72ccc87daa4e39802f1c93fe5b97089e6666d0e198726fdb1acccea66bebae5904064d3215a257fbf2cbdccfde6ba414970300b4376ca1b5a4f64bd4             1522 Release
- 40ce2adc11d89c41dfef8f2d5b923adbec851bfda9d7623856ecb9e7d5a9cd3980f477fb9281ac726224ff5d5673c9410cdfffc013cf957dd57d133cdda44504            55579 main/binary-amd64/Packages
- 761cc9375df586a65fe637ed08b050a6db92c68bb25c23c655a849cea5ffa778470ca035fb995e7953ff45ab9193502142686323c40c3ec2c026cd18038f9275            16796 main/binary-amd64/Packages.gz
+ ba73e168bec2fdad923dd346fa66c88a643cab7ca9316d267618666e2b02b795a0de9c7f8aa812c80128bd163ad7543e30af978c3be945af276740fd7ca32d2d             1522 Release
+ 59da432d25e6372ce5f70d458678915bc7bd3df4bc9d39d6578dd51a82a1d2e1f8fe3ce10eef8cdd038226b46e7f8e4c5783a1207132ae246183344444916a4b            56180 main/binary-amd64/Packages
+ 2b357fb1a8013b77fa8fec75f9694e858bea328ebdcd1efc04f4136b017f2eb99d4faec3df3b066be030f01863cde903e39eb0a79eb420e631bfbf9453592228            16976 main/binary-amd64/Packages.gz
