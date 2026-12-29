@@ -1,20 +1,39 @@
-# Linux Package Repositories
+![Verdictan shield](https://verdictan.com/brand/logo-128.png)
 
-The trusted release pipeline publishes the repository at
-`https://verdictan.github.io/packages`.
+# Verdictan
 
-The APT repository supports `amd64` Debian and Ubuntu systems. It uses the
-`stable` suite and the `main` component.
+[Verdictan](https://verdictan.com/) is a self-hosted AI gateway.
+It applies policies to model requests, routes traffic to providers, and records decisions.
 
-The RPM repository supports `x86_64` CentOS, RHEL, Fedora, and Amazon Linux
-2023 systems. It uses one distribution-neutral repository for compatible
-systems.
+## Install the CLI
 
-`ci/scripts/build_linux_package_repositories.sh` performs these actions:
+[Download a release](https://github.com/verdictan/packages/releases) for Linux or macOS.
+You can also install the CLI from [PyPI](https://pypi.org/project/verdictan/) or the [Arch User Repository](https://aur.archlinux.org/packages/verdictan-bin).
 
-1. Verify the package name, version, and architecture.
-2. Sign the RPM package with the repository OpenPGP key.
-3. Generate and sign the APT release metadata.
-4. Generate and sign the RPM repository metadata.
-5. Export the public key and client repository files.
-6. Reject a changed package for an indexed release version.
+Check the installed version.
+
+```sh
+verdictan --version
+```
+
+See the [CLI reference](https://verdictan.com/docs/cli/overview/) for commands and options.
+
+## Run the gateway
+
+The container image supports Linux on AMD64.
+Use the same version for the [Helm chart](https://github.com/orgs/verdictan/packages/container/package/charts%2Fverdictan) and the image.
+
+| Registry | Image |
+| --- | --- |
+| [GitHub](https://github.com/orgs/verdictan/packages/container/package/verdictan) | `ghcr.io/verdictan/verdictan` |
+| [Amazon ECR Public](https://gallery.ecr.aws/e4s9g0x9/verdictan) | `public.ecr.aws/e4s9g0x9/verdictan` |
+
+1. [Install the gateway](https://verdictan.com/docs/install-gateway/).
+2. [Connect an MCP client](https://verdictan.com/docs/api/mcp/).
+
+## Linux package repositories
+
+The [package repositories](https://verdictan.com/packages) contain signed APT and RPM packages.
+
+- APT supports Debian and Ubuntu on `amd64`. Use the `stable` suite and the `main` component.
+- RPM supports CentOS, RHEL, Fedora, and Amazon Linux 2023 on `x86_64`.
